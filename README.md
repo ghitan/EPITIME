@@ -48,7 +48,7 @@ for the numerical study of renewal epidemic models.
 
 ### References
 
-1 <a name="epitime-paper"></a>___EPITIME: A Computational Framework for Integral Epidemic Models
+1. <a name="epitime-paper"></a>___EPITIME: A Computational Framework for Integral Epidemic Models
    with Structure-Preserving Discretizations___<br/>
    B. Buonomo, E. Messina, C. Panico, M. Pezzella, G. Zanghirati<br/>
    Computer Modeling in Engineering & Sciences, 2026, 148(3).<br/>
